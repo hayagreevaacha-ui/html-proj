@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Legendary Page of Sri Hayagreeva Acha</title>
+    <style>
+        /* --- The Matrix Reset --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(-45deg, #0f172a, #1e1b4b, #2e1065, #3b0764);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-hidden: hidden;
+            padding: 20px;
+        }
+
+        /* --- Custom Keyframe Animations --- */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(139, 92, 246, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(139, 92, 246, 0.6); }
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* --- Card Container --- */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            animation: float 6s ease-in-out infinite, pulseGlow 4s ease-in-out infinite;
+            transition: transform 0.3s ease;
+        }
+
+        /* A little hover effect for interactivity */
+        .card:hover {
+            transform: scale(1.03) rotate(-1deg);
+            cursor: pointer;
+        }
+
+        /* --- Typography & Elements --- */
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #a78bfa, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: #cbd5e1;
+        }
+
+        /* --- The Spinning Element of Doom --- */
+        .gear-container {
+            margin: 20px auto;
+            width: 60px;
+            height: 60px;
+        }
+
+        .gear {
+            font-size: 50px;
+            display: inline-block;
+            animation: spin 4s linear infinite;
+        }
+
+        /* --- Fun Status Badge --- */
+        .badge {
+            display: inline-block;
+            background: #10b981;
+            color: #fff;
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="gear-container">
+            <span class="gear">⚙️</span>
+        </div>
+        
+        <h1>Sri Hayagreeva Acha</h1>
+        <div class="subtitle">Certified Code Conjurer & 8th Grade Overlord</div>
+        
+        <p>
+            Legend says this page was built using nothing but raw HTML, pure CSS magic, 
+            and a dangerous amount of optimism. No heavy JavaScript frameworks were harmed 
+            in the making of these smooth animations.
+        </p>
+
+        <p>
+            <strong>Current Goal:</strong> Master the web. <br>
+            <strong>Current Obstacle:</strong> Forgetting to close a single CSS bracket and accidental alignment chaos.
+        </p>
+
+        <span class="badge">CSS Status: Fully Animated</span>
+    </div>
+
+</body>
+</html>
